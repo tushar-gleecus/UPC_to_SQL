@@ -1,0 +1,109 @@
+{
+  "ProductMaster": {
+    "total_products": "number",
+    "products": [
+      {
+        "metadata": {
+          "name": "string",
+          "category": "string",
+          "brand": "string",
+          "type": "SmallWhiteGoods|LargeWhiteGoods|ConsumerElectronics|Other",
+          "manufacturer": {
+            "oem_name": "string",
+            "origin_country": "string",
+            "facility": "string"
+          },
+          "identity": {
+            "upc": "string",
+            "ean": "string",
+            "gtin": "string",
+            "variant": "string",
+            "model_number": "string",
+            "model_year": "string"
+          }
+        },
+        "technical": {
+          "weight": "string",
+          "dimensions": "string",
+          "repairability_score": "0-1",
+          "disassembly_complexity": "low|medium|high",
+          "average_life_span": "string",
+          "energy_efficiency_rating": "string"
+        },
+        "compliance": {
+          "authorized_needed": "yes|no",
+          "special_handling_required": "yes|no",
+          "contains_user_data": "yes|no",
+          "mandatory_data_wipe_needed": "yes|no",
+          "hazardous_materials": [
+            "lithium",
+            "mercury",
+            "lead",
+            "none"
+          ],
+          "required_certifications": [
+            "EPR",
+            "ISO",
+            "SPCB",
+            "RoHS",
+            "WEEE"
+          ]
+        },
+        "market_value": {
+          "valuation_timestamp": "ISO8601 datetime",
+          "location_context": "string",
+          "market_demand": "high|medium|low",
+          "average_sale_time": "string",
+          "current_market_value": "number",
+          "refurbished_market_value": "number",
+          "estimated_refurbish_cost": "number",
+          "expected_refurbish_profit": "number",
+          "total_parts_value": "number",
+          "net_parts_harvest_value": "number",
+          "total_recycling_value": "number",
+          "net_recycling_value": "number",
+          "disposal_cost": "number"
+        },
+        "materials_composition": [
+          {
+            "parent_component": "string",
+            "name": "string",
+            "type": "string",
+            "quantity": "number",
+            "uom": "each|kg|g",
+            "circularity": {
+              "reusability_score": "0-1",
+              "recyclability_score": "0-1",
+              "repairability_score": "0-1",
+              "material_recovery_routes": [
+                "reuse",
+                "repair",
+                "refurbish",
+                "parts_harvest",
+                "remanufacture",
+                "metal_recycle",
+                "plastic_recycle",
+                "energy_recovery"
+              ],
+              "recommended_action": "reuse|repair|refurbish|recycle|dispose"
+            },
+            "materials": [
+              {
+                "material_name": "string",
+                "fraction_weight": "number",
+                "hazardous": "boolean",
+                "recyclability": "0-1",
+                "virgin_emission_factor": "number (kgCO2/kg)",
+                "recycling_emission_factor": "number (kgCO2/kg)",
+                "refurbish_emission_factor": "number (kgCO2/kg)"
+              }
+            ]
+          }
+        ],
+        "additional_data": {
+          "source": "LLM"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "batch_output": [
+    {
+      "upc": "721750048882",
+      "product": {
+        "metadata": {
+          "name": "MULTIMFG 12SPV0-HP-X-D Solar Charge Controller",
+          "category": "Solar Power Equipment",
+          "brand": "MULTIMFG",
+          "type": "ConsumerElectronics",
+          "manufacturer": {
+            "oem_name": "Multi-Manufacturing Inc.",
+            "origin_country": "USA",
+            "facility": "Unknown"
+          },
+          "identity": {
+            "upc": "721750048882",
+            "ean": "0721750048882",
+            "gtin": "00721750048882",
+            "variant": "Standard",
+            "model_number": "12SPV0-HP-X-D",
+            "model_year": "2021"
+          }
+        },
+        "technical": {
+          "weight": "1.8 kg",
+          "dimensions": "21.5 x 15.2 x 7.8 cm",
+          "repairability_score": "0.65",
+          "disassembly_complexity": "medium",
+          "average_life_span": "12 years",
+          "energy_efficiency_rating": "A+"
+        },
+        "compliance": {
+          "authorized_needed": "no",
+          "special_handling_required": "yes",
+          "contains_user_data": "no",
+          "mandatory_data_wipe_needed": "no",
+          "hazardous_materials": [
+            "lead",
+            "none"
+          ],
+          "required_certifications": [
+            "RoHS",
+            "WEEE",
+            "ISO"
+          ]
+        },
+        "market_value": {
+          "valuation_timestamp": "2024-05-22T14:30:00Z",
+          "location_context": "Global",
+          "market_demand": "medium",
+          "average_sale_time": "45 days",
+          "current_market_value": 75.0,
+          "refurbished_market_value": 110.0,
+          "estimated_refurbish_cost": 25.0,
+          "expected_refurbish_profit": 10.0,
+          "total_parts_value": 35.0,
+          "net_parts_harvest_value": 28.0,
+          "total_recycling_value": 4.5,
+          "net_recycling_value": 1.2,
+          "disposal_cost": 5.0
+        },
+        "materials_composition": [
+          {
+            "parent_component": "Chassis",
+            "name": "External Casing",
+            "type": "Metal",
+            "quantity": 0.95,
+            "uom": "kg",
+            "circularity": {
+              "reusability_score": "0.8",
+              "recyclability_score": "0.95",
+              "repairability_score": "0.9",
+              "material_recovery_routes": [
+                "metal_recycle",
+                "reuse"
+              ],
+              "recommended_action": "recycle"
+            },
+            "materials": [
+              {
+                "material_name": "Aluminum",
+                "fraction_weight": 0.85,
+                "hazardous": false,
+                "recyclability": "0.98",
+                "virgin_emission_factor": 12.5,
+                "recycling_emission_factor": 0.6,
+                "refurbish_emission_factor": 0.1
+              },
+              {
+                "material_name": "Steel",
+                "fraction_weight": 0.15,
+                "hazardous": false,
+                "recyclability": "0.95",
+                "virgin_emission_factor": 2.3,
+                "recycling_emission_factor": 0.4,
+                "refurbish_emission_factor": 0.05
+              }
+            ]
+          },
+          {
+            "parent_component": "Electronics",
+            "name": "Main PCB Assembly",
+            "type": "PCB",
+            "quantity": 0.65,
+            "uom": "kg",
+            "circularity": {
+              "reusability_score": "0.4",
+              "recyclability_score": "0.7",
+              "repairability_score": "0.5",
+              "material_recovery_routes": [
+                "repair",
+                "parts_harvest",
+                "metal_recycle"
+              ],
+              "recommended_action": "repair"
+            },
+            "materials": [
+              {
+                "material_name": "Copper",
+                "fraction_weight": 0.4,
+                "hazardous": false,
+                "recyclability": "0.9",
+                "virgin_emission_factor": 4.5,
+                "recycling_emission_factor": 0.8,
+                "refurbish_emission_factor": 0.2
+              },
+              {
+                "material_name": "FR4 Epoxy Resin",
+                "fraction_weight": 0.55,
+                "hazardous": false,
+                "recyclability": "0.1",
+                "virgin_emission_factor": 3.8,
+                "recycling_emission_factor": 3.0,
+                "refurbish_emission_factor": 0.5
+              },
+              {
+                "material_name": "Lead Solder",
+                "fraction_weight": 0.05,
+                "hazardous": true,
+                "recyclability": "0.5",
+                "virgin_emission_factor": 1.7,
+                "recycling_emission_factor": 0.9,
+                "refurbish_emission_factor": 0.1
+              }
+            ]
+          },
+          {
+            "parent_component": "Connectors",
+            "name": "Terminal Blocks",
+            "type": "Plastic/Metal",
+            "quantity": 0.2,
+            "uom": "kg",
+            "circularity": {
+              "reusability_score": "0.7",
+              "recyclability_score": "0.4",
+              "repairability_score": "0.8",
+              "material_recovery_routes": [
+                "reuse",
+                "plastic_recycle"
+              ],
+              "recommended_action": "reuse"
+            },
+            "materials": [
+              {
+                "material_name": "ABS Plastic",
+                "fraction_weight": 0.7,
+                "hazardous": false,
+                "recyclability": "0.8",
+                "virgin_emission_factor": 3.1,
+                "recycling_emission_factor": 1.2,
+                "refurbish_emission_factor": 0.1
+              },
+              {
+                "material_name": "Brass",
+                "fraction_weight": 0.3,
+                "hazardous": false,
+                "recyclability": "0.9",
+                "virgin_emission_factor": 4.2,
+                "recycling_emission_factor": 0.7,
+                "refurbish_emission_factor": 0.1
+              }
+            ]
+          }
+        ],
+        "additional_data": {
+          "source": "LLM"
+        }
+      },
+      "status": "fallback",
+      "processing_time_sec": 11.89
+    }
+  ],
+  "missing_upcs": []
+}

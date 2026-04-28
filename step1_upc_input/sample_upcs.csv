@@ -1,0 +1,18 @@
+upc,product_name,category
+012345678905,Coca-Cola 12oz,Beverages
+012345678905,Coca-Cola 12oz Duplicate,Beverages
+073140033681,Lay's Classic Chips,Snacks
+012000001087,Pepsi 20oz,Beverages
+123456789012.0,Float UPC Example,Grocery
+ 036000291452 ,Tide Pods (padded),Household
+038000845031,Kellogg's Corn Flakes,Breakfast
+ABC-XYZ,Not a UPC,Junk
+,Empty UPC,Grocery
+00000,Too Short,Misc
+7622210951717,Toblerone,Candy
+043000208489,Kraft Mac n Cheese,Grocery
+021000015030,Philadelphia Cream Cheese,Dairy
+031200025635,Birds Eye Vegetables,Frozen
+192503000010,JBL Headphones EAN,Electronics
+!!@#invalid!!,Garbage Value,Junk
+0885909950805,Apple EarPods,Electronics
